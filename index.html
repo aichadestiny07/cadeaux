@@ -1,0 +1,591 @@
+```html
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Destiny fête ses 20 ans</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main>
+
+        <!-- =========================
+             ÉCRAN 1 : ACCUEIL
+        ========================== -->
+
+        <section class="slide active" id="accueil">
+
+            <div class="hero-content">
+
+                <p class="eyebrow">ÉDITION SPÉCIALE • 2027</p>
+
+                <h1>
+                    DESTINY
+                    <br>
+                    <span>FÊTE SES 20 ANS</span>
+                </h1>
+
+                <p class="hero-subtitle">
+                    Vingt ans de vie, d'amour et de beaux souvenirs.
+                </p>
+
+                <!-- COMPTE À REBOURS -->
+
+                <div class="countdown">
+
+                    <div>
+                        <strong id="days">00</strong>
+                        <small>JOURS</small>
+                    </div>
+
+                    <div>
+                        <strong id="hours">00</strong>
+                        <small>HEURES</small>
+                    </div>
+
+                    <div>
+                        <strong id="minutes">00</strong>
+                        <small>MINUTES</small>
+                    </div>
+
+                    <div>
+                        <strong id="seconds">00</strong>
+                        <small>SECONDES</small>
+                    </div>
+
+                </div>
+
+                <p class="birthday-date">
+                    31 JANVIER 2027
+                </p>
+
+                <button class="main-button" onclick="showSlide('presentation')">
+                    DÉCOUVRIR →
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             ÉCRAN 2 : PRÉSENTATION
+        ========================== -->
+
+        <section class="slide" id="presentation">
+
+            <div class="content-box">
+
+                <p class="eyebrow">
+                    BIENVENUE DANS MON UNIVERS
+                </p>
+
+                <h2>
+                    Une petite envie,
+                    <br>
+                    beaucoup d'amour.
+                </h2>
+
+                <p class="intro-text">
+                    Coucou tout le monde !
+
+                    Bienvenue dans ma liste de souhaits pour mes 20 ans.
+
+                    Cette année représente une étape spéciale dans ma vie.
+                    J'ai donc décidé de créer ce petit espace pour partager
+                    avec vous quelques cadeaux qui me feraient énormément
+                    plaisir.
+
+                    Chaque attention, chaque geste et chaque pensée
+                    compteront beaucoup pour moi.
+                </p>
+
+                <p class="signature">
+                    Avec amour, Destiny ♡
+                </p>
+
+                <button class="main-button" onclick="showSlide('cadeaux')">
+                    VOIR MA LISTE →
+                </button>
+
+                <button class="back-button" onclick="showSlide('accueil')">
+                    ← Retour à l'accueil
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             ÉCRAN 3 : LISTE DES CADEAUX
+        ========================== -->
+
+        <section class="slide" id="cadeaux">
+
+            <div class="content-box wishlist-box">
+
+                <p class="eyebrow">
+                    MA SÉLECTION SPÉCIALE
+                </p>
+
+                <h2>
+                    Ma liste de souhaits
+                </h2>
+
+                <p class="section-description">
+                    Voici quelques petites choses qui me feraient plaisir
+                    pour célébrer mes 20 ans.
+                </p>
+
+
+                <div class="gift-card">
+
+                    <p class="gift-number" id="gift-number">
+                        CADEAU 01 / 18
+                    </p>
+
+                    <div class="gift-image-container">
+
+                        <img
+                            id="gift-image"
+                            src=""
+                            alt="Photo du cadeau"
+                        >
+
+                    </div>
+
+                    <p class="gift-category" id="gift-category"></p>
+
+                    <h3 id="gift-name"></h3>
+
+                    <p class="gift-description" id="gift-description"></p>
+
+
+                    <!-- NAVIGATION -->
+
+                    <div class="navigation">
+
+                        <button id="previous" class="arrow-button">
+                            ←
+                        </button>
+
+                        <span id="position">
+                            01 — 18
+                        </span>
+
+                        <button id="next" class="arrow-button">
+                            →
+                        </button>
+
+                    </div>
+
+                    <p class="navigation-help">
+                        Utilisez les flèches pour découvrir les autres cadeaux.
+                    </p>
+
+                </div>
+
+
+                <button class="main-button" onclick="showSlide('merci')">
+                    TERMINER →
+                </button>
+
+                <button class="back-button" onclick="showSlide('presentation')">
+                    ← Retour à la présentation
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             ÉCRAN 4 : REMERCIEMENTS
+        ========================== -->
+
+        <section class="slide" id="merci">
+
+            <div class="content-box">
+
+                <p class="eyebrow">
+                    AVEC TOUT MON AMOUR
+                </p>
+
+                <h2>
+                    Merci de faire partie de mon histoire.
+                </h2>
+
+                <p class="intro-text">
+
+                    Merci d'avoir pris le temps de découvrir ma liste
+                    de souhaits.
+
+                    Votre présence, votre affection et vos petites
+                    attentions rendront cette étape encore plus belle.
+
+                    Peu importe le cadeau, c'est avant tout l'amour
+                    qui compte. ♡
+
+                </p>
+
+                <p class="signature">
+                    Avec amour, Destiny ♡
+                </p>
+
+                <button class="main-button" onclick="showSlide('accueil')">
+                    REVENIR À L'ACCUEIL
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+
+    <footer>
+
+        <p>
+            © 2027 • DESTINY FÊTE SES 20 ANS
+        </p>
+
+    </footer>
+
+
+
+    <!-- =========================
+         JAVASCRIPT
+    ========================== -->
+
+    <script>
+
+
+        // ==================================
+        // 1. CHANGEMENT D'ÉCRAN
+        // ==================================
+
+        function showSlide(id) {
+
+            const slides = document.querySelectorAll(".slide");
+
+            slides.forEach(slide => {
+                slide.classList.remove("active");
+            });
+
+            const selectedSlide = document.getElementById(id);
+
+            if (selectedSlide) {
+                selectedSlide.classList.add("active");
+            }
+
+            window.scrollTo({
+                top: 0,
+                behavior: "smooth"
+            });
+
+        }
+
+
+
+        // ==================================
+        // 2. COMPTE À REBOURS
+        // ==================================
+
+        const birthday = new Date(
+            "2027-01-31T00:00:00"
+        ).getTime();
+
+
+        function updateCountdown() {
+
+            const now = new Date().getTime();
+
+            const distance = birthday - now;
+
+
+            if (distance <= 0) {
+
+                document.getElementById("days").textContent = "00";
+
+                document.getElementById("hours").textContent = "00";
+
+                document.getElementById("minutes").textContent = "00";
+
+                document.getElementById("seconds").textContent = "00";
+
+                return;
+
+            }
+
+
+            const days = Math.floor(
+                distance / (1000 * 60 * 60 * 24)
+            );
+
+            const hours = Math.floor(
+                (distance / (1000 * 60 * 60)) % 24
+            );
+
+            const minutes = Math.floor(
+                (distance / (1000 * 60)) % 60
+            );
+
+            const seconds = Math.floor(
+                (distance / 1000) % 60
+            );
+
+
+            document.getElementById("days").textContent = days;
+
+            document.getElementById("hours").textContent =
+                String(hours).padStart(2, "0");
+
+            document.getElementById("minutes").textContent =
+                String(minutes).padStart(2, "0");
+
+            document.getElementById("seconds").textContent =
+                String(seconds).padStart(2, "0");
+
+        }
+
+
+        updateCountdown();
+
+        setInterval(updateCountdown, 1000);
+
+
+
+        // ==================================
+        // 3. LISTE DES CADEAUX
+        // ==================================
+
+        const gifts = [
+
+            {
+                name: "Grosse peluche",
+                category: "DOUCEUR ET CÂLINS",
+                description: "Une grande et magnifique peluche toute douce pour mes 20 ans.",
+                image: "peluche.jpg"
+            },
+
+            {
+                name: "Sac Coach Rowan",
+                category: "SACS ET ACCESSOIRES",
+                description: "Un de mes sacs de rêve. Disponible en noir, rose ou bleu.",
+                image: "images/sac-coach.jpg"
+            },
+
+            {
+                name: "Babouches Hermès",
+                category: "MODE ET ACCESSOIRES",
+                description: "Une jolie paire de babouches Hermès. Pointure 40.",
+                image: "images/babouches-hermes.jpg"
+            },
+
+            {
+                name: "Kit de maquillage",
+                category: "BEAUTÉ ET MAKE-UP",
+                description: "Un joli kit de maquillage complet pour mes moments beauté.",
+                image: "images/maquillage.jpg"
+            },
+
+            {
+                name: "Un grand cadre photo",
+                category: "SOUVENIRS ET DÉCORATION",
+                description: "Un grand cadre pour conserver et exposer mes plus beaux souvenirs.",
+                image: "images/cadre-photo.jpg"
+            },
+
+            {
+                name: "Collection de parfums",
+                category: "BEAUTÉ ET PARFUMS",
+                description: "De jolis parfums pour compléter ma collection.",
+                image: "images/parfums.jpg"
+            },
+
+            {
+                name: "Appareils pour cheveux",
+                category: "BEAUTÉ ET SOIN DES CHEVEUX",
+                description: "Un peigne chauffant, un lisseur et un sèche-cheveux.",
+                image: "images/appareils-cheveux.jpg"
+            },
+
+            {
+                name: "Montres",
+                category: "BIJOUX ET ACCESSOIRES",
+                description: "Une jolie montre élégante pour compléter mes tenues.",
+                image: "images/montres.jpg"
+            },
+
+            {
+                name: "Pochettes personnalisées iPhone",
+                category: "PERSONNALISATION",
+                description: "Des pochettes pour iPhone personnalisées avec mes propres photos.",
+                image: "images/pochettes-iphone.jpg"
+            },
+
+            {
+                name: "Une enveloppe surprise",
+                category: "PETITES ATTENTIONS",
+                description: "Une petite contribution financière de plus de 50 $.",
+                image: "images/argent.jpg"
+            },
+
+            {
+                name: "Panier SHEIN",
+                category: "MODE ET SHOPPING",
+                description: "Un panier SHEIN d'une valeur de 100 $ ou plus.",
+                image: "images/shein.jpg"
+            },
+
+            {
+                name: "Bible personnalisée",
+                category: "FOI ET OBJETS PERSONNELS",
+                description: "Une jolie Bible personnalisée avec mon prénom : AÏCHA DESTINY.",
+                image: "images/bible.jpg"
+            },
+
+            {
+                name: "Un doudou et 20 lettres",
+                category: "CADEAUX SYMBOLIQUES",
+                description: "Un joli doudou accompagné de 20 lettres, une pour chaque année de ma vie.",
+                image: "images/doudou-lettres.jpg"
+            },
+
+            {
+                name: "Une boîte personnalisée",
+                category: "CADEAUX PERSONNALISÉS",
+                description: "Un joli panier contenant des fleurs, du chocolat, un miroir de poche et une lettre d'anniversaire.",
+                image: "images/boite-personnalisee.jpg"
+            },
+
+            {
+                name: "Accessoires pour cheveux",
+                category: "BEAUTÉ ET ACCESSOIRES",
+                description: "Bandeaux, chouchous, pinces à cheveux, bonnet en satin, brosse et miroir de poche.",
+                image: "images/accessoires-cheveux.jpg"
+            },
+
+            {
+                name: "Power bank",
+                category: "TECHNOLOGIE",
+                description: "Une batterie externe pratique pour garder mon téléphone chargé partout.",
+                image: "images/power-bank.jpg"
+            },
+
+            {
+                name: "20 cadeaux pour mes 20 ans",
+                category: "ÉDITION SPÉCIALE 20 ANS",
+                description: "Recevoir 20 petits cadeaux pour célébrer mes 20 années de vie. Une surprise pour chaque année ! 🤎",
+                image: "images/20-cadeaux.jpg"
+            },
+
+            {
+                name: "Talons Louboutin",
+                category: "MODE ET ACCESSOIRES",
+                description: "Une jolie paire de talons Louboutin. Pointure 40.",
+                image: "images/talons-louboutin.jpg"
+            }
+
+        ];
+
+
+
+        // ==================================
+        // 4. AFFICHAGE DES CADEAUX
+        // ==================================
+
+        let currentGift = 0;
+
+
+        function showGift(index) {
+
+            const gift = gifts[index];
+
+            const image = document.getElementById("gift-image");
+
+            image.src = gift.image;
+
+            image.alt = gift.name;
+
+            document.getElementById("gift-name").textContent =
+                gift.name;
+
+            document.getElementById("gift-category").textContent =
+                gift.category;
+
+            document.getElementById("gift-description").textContent =
+                gift.description;
+
+
+            document.getElementById("gift-number").textContent =
+                `CADEAU ${String(index + 1).padStart(2, "0")} / ${String(gifts.length).padStart(2, "0")}`;
+
+
+            document.getElementById("position").textContent =
+                `${String(index + 1).padStart(2, "0")} — ${String(gifts.length).padStart(2, "0")}`;
+
+        }
+
+
+
+        // ==================================
+        // 5. BOUTON SUIVANT
+        // ==================================
+
+        document.getElementById("next").addEventListener("click", function() {
+
+            currentGift++;
+
+            if (currentGift >= gifts.length) {
+                currentGift = 0;
+            }
+
+            showGift(currentGift);
+
+        });
+
+
+
+        // ==================================
+        // 6. BOUTON PRÉCÉDENT
+        // ==================================
+
+        document.getElementById("previous").addEventListener("click", function() {
+
+            currentGift--;
+
+            if (currentGift < 0) {
+                currentGift = gifts.length - 1;
+            }
+
+            showGift(currentGift);
+
+        });
+
+
+
+        // ==================================
+        // 7. INITIALISATION
+        // ==================================
+
+        showGift(currentGift);
+
+
+    </script>
+
+
+</body>
+
+</html>

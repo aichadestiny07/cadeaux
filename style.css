@@ -1,0 +1,447 @@
+
+/* =========================
+   COULEURS ET BASE
+========================= */
+
+:root {
+    --fonce: #392820;
+    --mocha: #70503F;
+    --marron: #9B7861;
+    --champagne: #D8C19B;
+    --creme: #F8F3ED;
+    --beige: #EEE4D9;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Georgia, "Times New Roman", serif;
+    background: var(--creme);
+    color: var(--fonce);
+    min-height: 100vh;
+}
+
+/* =========================
+   NAVIGATION
+========================= */
+
+.navbar {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 28px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 10;
+}
+
+.logo,
+.nav-link {
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: var(--champagne);
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.nav-link {
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+/* =========================
+   SYSTÈME D'ÉCRANS
+========================= */
+
+.slide {
+    display: none;
+    min-height: 100vh;
+    padding: 110px 20px 80px;
+    align-items: center;
+    justify-content: center;
+    animation: apparition 0.6s ease;
+}
+
+.slide.active {
+    display: flex;
+}
+
+@keyframes apparition {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* =========================
+   ACCUEIL
+========================= */
+
+#accueil {
+    background:
+        linear-gradient(rgba(39, 27, 22, 0.76),
+        rgba(39, 27, 22, 0.78)),
+        url("https://images.unsplash.com/photo-1513151233558-d860c5398176?w=1600")
+        center/cover no-repeat;
+
+    color: white;
+    text-align: center;
+}
+
+.hero-content {
+    max-width: 800px;
+    width: 100%;
+    margin: auto;
+}
+
+.eyebrow {
+    color: var(--marron);
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+    letter-spacing: 4px;
+    margin-bottom: 25px;
+}
+
+#accueil .eyebrow {
+    color: var(--champagne);
+}
+
+.hero-content h1 {
+    font-size: clamp(48px, 9vw, 100px);
+    line-height: 1;
+    letter-spacing: 3px;
+}
+
+.hero-content h1 span {
+    color: var(--champagne);
+}
+
+.hero-subtitle {
+    margin-top: 25px;
+    color: #E9DDD1;
+    font-style: italic;
+    font-size: 17px;
+}
+
+.birthday-date {
+    color: var(--champagne);
+    letter-spacing: 4px;
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    margin: 25px 0;
+}
+
+/* COMPTE À REBOURS */
+
+.countdown {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin: 45px 0 20px;
+}
+
+.countdown div {
+    min-width: 85px;
+    padding: 15px 10px;
+    border: 1px solid rgba(216, 193, 155, 0.6);
+    background: rgba(255, 255, 255, 0.08);
+}
+
+.countdown strong {
+    display: block;
+    color: var(--champagne);
+    font-size: 30px;
+}
+
+.countdown small {
+    font-family: Arial, sans-serif;
+    font-size: 9px;
+    letter-spacing: 1px;
+}
+
+/* =========================
+   BOUTONS
+========================= */
+
+.main-button {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 15px 28px;
+    background: var(--champagne);
+    border: 1px solid var(--champagne);
+    color: var(--fonce);
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.main-button:hover {
+    background: white;
+    border-color: white;
+    transform: translateY(-3px);
+}
+
+.back-button {
+    display: block;
+    margin: 25px auto 0;
+    background: transparent;
+    border: none;
+    color: var(--mocha);
+    font-size: 13px;
+    cursor: pointer;
+}
+
+/* =========================
+   PRÉSENTATION
+========================= */
+
+#presentation,
+#merci {
+    background:
+        linear-gradient(rgba(248, 243, 237, 0.93),
+        rgba(248, 243, 237, 0.93)),
+        url("https://images.unsplash.com/photo-1603006905003-be475563bc59?w=1200")
+        center/cover no-repeat;
+    text-align: center;
+}
+
+.content-box {
+    max-width: 750px;
+    width: 100%;
+    margin: auto;
+    text-align: center;
+}
+
+.content-box h2 {
+    color: var(--mocha);
+    font-size: clamp(36px, 6vw, 55px);
+    line-height: 1.15;
+    margin-bottom: 30px;
+}
+
+.intro-text {
+    max-width: 650px;
+    margin: 0 auto;
+    color: #75665D;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    line-height: 2;
+    white-space: pre-line;
+}
+
+.signature {
+    color: var(--mocha);
+    font-size: 21px;
+    font-style: italic;
+    margin-top: 30px;
+}
+
+/* =========================
+   LISTE DES CADEAUX
+========================= */
+
+#cadeaux {
+    background: var(--beige);
+}
+
+.wishlist-box {
+    max-width: 680px;
+}
+
+.section-description {
+    color: #75665D;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 35px;
+}
+
+.gift-card {
+    background: var(--creme);
+    padding: 35px;
+    box-shadow: 0 15px 45px rgba(57, 40, 32, 0.10);
+}
+
+.gift-number {
+    color: var(--marron);
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+    letter-spacing: 3px;
+    margin-bottom: 25px;
+}
+
+.gift-image-container {
+    width: 100%;
+    height: 350px;
+    background: white;
+    overflow: hidden;
+}
+
+.gift-image-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    transition: transform 0.4s;
+}
+
+.gift-image-container img:hover {
+    transform: scale(1.04);
+}
+
+.gift-category {
+    color: var(--marron);
+    font-family: Arial, sans-serif;
+    font-size: 10px;
+    letter-spacing: 3px;
+    margin-top: 30px;
+}
+
+.gift-card h3 {
+    color: var(--fonce);
+    font-size: 34px;
+    margin: 15px 0;
+}
+
+.gift-description {
+    color: #75665D;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.gift-price {
+    color: var(--mocha);
+    font-size: 13px;
+    font-style: italic;
+    margin-top: 18px;
+}
+
+/* FLÈCHES DE NAVIGATION */
+
+.navigation {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 35px;
+    margin-top: 35px;
+}
+
+.navigation span {
+    color: var(--mocha);
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.arrow-button {
+    width: 45px;
+    height: 45px;
+    border: 1px solid var(--mocha);
+    border-radius: 50%;
+    background: transparent;
+    color: var(--mocha);
+    font-size: 22px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.arrow-button:hover {
+    background: var(--mocha);
+    color: white;
+}
+
+.navigation-help {
+    color: #927C6D;
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+    margin-top: 20px;
+}
+
+/* =========================
+   PIED DE PAGE
+========================= */
+
+footer {
+    background: var(--fonce);
+    color: var(--champagne);
+    text-align: center;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+/* =========================
+   TÉLÉPHONE
+========================= */
+
+@media (max-width: 600px) {
+
+    .navbar {
+        padding: 22px 5%;
+    }
+
+    .nav-link {
+        font-size: 9px;
+    }
+
+    .countdown {
+        gap: 5px;
+    }
+
+    .countdown div {
+        min-width: 62px;
+        padding: 12px 5px;
+    }
+
+    .countdown strong {
+        font-size: 22px;
+    }
+
+    .countdown small {
+        font-size: 7px;
+    }
+
+    .slide {
+        padding: 100px 18px 60px;
+    }
+
+    .gift-card {
+        padding: 20px;
+    }
+
+    .gift-image-container {
+        height: 260px;
+    }
+
+    .gift-card h3 {
+        font-size: 27px;
+    }
+
+    .content-box h2 {
+        font-size: 36px;
+    }
+}
